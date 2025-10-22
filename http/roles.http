@@ -1,0 +1,25 @@
+POST http://localhost:3000/api/v1/roles HTTP/1.1
+Content-Type: application/json
+
+{
+    "name": "guest",
+    "permissions": ["posts_read"]
+}
+
+###
+GET http://localhost:3000/api/v1/roles HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YWQ5Y2VkNzNjNjVhOWUxZGU4M2EwNiIsImVtYWlsIjoic2FudGlAdGVzdC5jb20iLCJ1c2VybmFtZSI6InNhbnRpRGV2IiwiaWF0IjoxNzYwNzEwNTU4LCJleHAiOjE3NjA3MTQxNTh9.PszM7dPcl5qB6fNu5BmOCVfDThz86s2--v1jnnJzK34
+
+###
+GET http://localhost:3000/api/v1/roles/68a45faf7894ac7e59a3f1d8 HTTP/1.1
+
+###
+PUT http://localhost:3000/api/v1/roles/68a460057894ac7e59a3f1de HTTP/1.1
+Content-Type: application/json
+
+{
+    "name": "test"
+}
+
+###
+DELETE http://localhost:3000/api/v1/roles/68a3367a49f38c2374920bde HTTP/1.1

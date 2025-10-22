@@ -1,0 +1,29 @@
+POST http://localhost:3000/api/v1/users HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZjY1ODI4ODk1ZGNhNmNmMDQzZTYwYSIsImVtYWlsIjoiYWRtaW5AYWRtaW4uY29tIiwidXNlcm5hbWUiOiJhZG1pbkRldiIsImlhdCI6MTc2MDk3NTA0NywiZXhwIjoxNzYwOTgyMjQ3fQ.RzM7FW_Mfmd3_VYv1U3SjqevWTjeh9Ndhxe-js7sffw
+
+{
+    "name": "user",
+    "username": "user",
+    "email": "user@user.com",
+    "password": "user1234",
+    "roles": ["user"]
+}
+
+###
+GET http://localhost:3000/api/v1/users HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZjY1YTc5ODk1ZGNhNmNmMDQzZTYxNyIsImVtYWlsIjoiZ3Vlc3RAZ3Vlc3QuY29tIiwidXNlcm5hbWUiOiJndWVzdERldiIsImlhdCI6MTc2MTE0MTEyMSwiZXhwIjoxNzYxMTQ4MzIxfQ.gcO-uKKSS00HRovnKXf48aDBap1vpcK8yJQMdJZJtx8
+
+###
+PUT http://localhost:3000/api/v1/users/68a3365049f38c2374920bdc HTTP/1.1
+Content-Type: application/json
+
+{
+    "name": "Tiago"
+}
+
+###
+GET http://localhost:3000/api/v1/users/68a3367a49f38c2374920bde HTTP/1.1
+
+###
+DELETE http://localhost:3000/api/v1/users/68a7219d591d0c1dc1f589ab HTTP/1.1

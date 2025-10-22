@@ -1,0 +1,26 @@
+POST http://localhost:3000/api/v1/posts HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZjY1YTc5ODk1ZGNhNmNmMDQzZTYxNyIsImVtYWlsIjoiZ3Vlc3RAZ3Vlc3QuY29tIiwidXNlcm5hbWUiOiJndWVzdERldiIsImlhdCI6MTc2MTEzODM0OCwiZXhwIjoxNzYxMTQ1NTQ4fQ.7suR5QZXHZ6C_ax82aPaII4u8c1pebp7OQhiRfqpNeo
+
+{
+    "title": "test post 4"
+}
+
+###
+GET http://localhost:3000/api/v1/posts HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YWQ5Y2VkNzNjNjVhOWUxZGU4M2EwNiIsImVtYWlsIjoic2FudGlAdGVzdC5jb20iLCJ1c2VybmFtZSI6InNhbnRpRGV2IiwiaWF0IjoxNzYwNzA0Nzg4LCJleHAiOjE3NjA3MDgzODh9.id5WzXf53wX9Do4kg9kUTTSKMR9w1mhaKEDAh_frGnk
+
+###
+GET http://localhost:3000/api/v1/posts/68a45faf7894ac7e59a3f1d8 HTTP/1.1
+
+###
+PUT http://localhost:3000/api/v1/posts/68a460057894ac7e59a3f1de HTTP/1.1
+Content-Type: application/json
+
+{
+    "title": "updated post",
+    "content": "This is an updated test post."
+}
+
+###
+DELETE http://localhost:3000/api/v1/posts/68a3367a49f38c2374920bde HTTP/1.1
