@@ -1,5 +1,5 @@
 import { loginUser, registerUser } from "@controllers/auth/authControllers";
-import { getPermissions, verifyToken } from "middlewares/auth";
+import { getPermissions, verifyToken } from "@middlewares/auth";
 import { Router } from "express";
 import {
   createUser,
@@ -22,7 +22,7 @@ import {
   findPostsById,
   updatePosts,
 } from "@controllers/postsControllers";
-import { checkRoles } from "middlewares/roles";
+import { checkRoles } from "@middlewares/roles";
 
 const router = Router();
 

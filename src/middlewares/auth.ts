@@ -3,7 +3,7 @@ import { UserService } from "@services/UserServices";
 import { NextFunction, Request, Response } from "express";
 import { IUserRepository, IUserService, User } from "types/UserTypes";
 import jwt from "jsonwebtoken";
-import { Method, permissions } from "types/PermissionsTypes";
+import { Method, permissions } from "../types/PermissionsTypes";
 
 const userRepository: IUserRepository = new UserRepository();
 const userService: IUserService = new UserService(userRepository);
